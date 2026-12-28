@@ -39,7 +39,7 @@ jobs:
       # checkout は不要。差分は GitHub API（dependency graph）から取得するため、
       # PR のコードをランナーに展開しない分だけ攻撃面も小さくなる。
       - name: Dependency Review
-        uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
         with:
           # moderate 以上の既知脆弱性を含む依存の追加をブロックする。
           # low まで止めると開発が頻繁に止まり、形骸化して無視されがちになるため moderate を採用。
